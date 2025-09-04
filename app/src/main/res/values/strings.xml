@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Lista de Compras</string>
+    <string name="add_product">Agregar Producto</string>
+    <string name="product_name">Nombre del producto</string>
+    <string name="all">Todos</string>
+    <string name="pending">Pendientes</string>
+    <string name="purchased">Comprados</string>
+    <string name="filter_by_date">Filtrar por Fecha</string>
+    <string name="view_report">Ver Reporte</string>
+    <string name="dark_mode">Modo Oscuro</string>
+    <string name="delete_product">Eliminar Producto</string>
+    <string name="delete_confirmation">¿Estás seguro de que quieres eliminar este producto?</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="product_added">Producto agregado exitosamente</string>
+    <string name="product_deleted">Producto eliminado</string>
+    <string name="marked_purchased">Producto marcado como comprado</string>
+    <string name="marked_pending">Producto marcado como pendiente</string>
+    <string name="enter_product_name">Por favor ingresa el nombre del producto</string>
+    <string name="error_adding_product">Error al agregar el producto</string>
+    <string name="shopping_report">Reporte de Compras</string>
+    <string name="shopping_statistics">Estadísticas de Compras</string>
+    <string name="total_products">Total de Productos</string>
+    <string name="purchased_products">Productos Comprados</string>
+    <string name="pending_products">Productos Pendientes</string>
+    <string name="completion_rate">Porcentaje de Completitud</string>
+    <string name="lista_de_compras">Lista de Compras</string>
+</resources>
